@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--primary-color);
+    color: #F6F6F6;   
+    box-sizing: border-box;
+}
+
+strong {
+    color: #22D4FD
+}
+
+:root{
+    --primary-color: #5F5D9C;
+    --secondary-color: #6196A6;
+    --third-color: #A4CE95;
+    --hover-color: #272727;
+
+    --font-montserrat: 'Monserrat', sans-serif;
+    --font-krona: "Krona One", sans-serif;
+}
+
+.header{
+    padding: 2% 0% 0% 15%;
+}
+
+.headermenu{
+    display: flex;
+    gap: 80px;
+}
+
+.headermenu_link{
+    font-family:var(--font-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--third-color);
+    text-decoration: none;
+}
+
+.highlight-title{
+    color: var(--third-color);
+}
+
+.presentation{
+    display: flex;
+    align-items: center;
+    padding: 6% 15%;
+    justify-content: space-between;
+    gap: 82px;
+
+}
+
+.presentation_content{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.presentation_content_title{
+    font-family: var(--font-krona);
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.25rem;
+}
+
+.presentation_content_paragraph{
+    font-family: var(--font-montserrat);
+    font-size: 1.5rem;
+}
+
+.presentation_links{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.presentation_links_buttons{
+    width: 50%;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;
+    font-family: var(--font-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--secondary-color);
+    border: 2PX solid var(--third-color);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.presentation_links_buttons:hover{
+    background-color: var(--hover-color);
+}
+
+.subtitle{
+    font-family: var(--font-krona);
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.footer{
+    background-color: var(--third-color);
+    padding: 24px;
+    color: var(--primary-color);
+    text-align: center;
+    font-family:var(--font-montserrat);
+    font-size: 1.5rem;
+}
+
+.presentationImage{
+    width: 50%;
+}
+
+@media (max-width: 1200px){
+
+.header{
+    padding: 10%;
+}
+
+.headermenu{
+    justify-content: center;
+}
+
+.presentation{
+    flex-direction: column-reverse;
+    padding: 5%;
+}
+
+.presentation_content{
+    width: auto;
+}
+
+}
+
+/*tarea curso
+a{
+    background-color: grey;
+    border-radius: 16px;
+    text-decoration: none;
+}*/
+
